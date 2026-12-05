@@ -38,14 +38,4 @@ public class ProjetServiceImpl implements IProjetService {
     public List<Projet> getAllProjets() {
         return projetRepository.findAll();
     }
-
-    public int testBugSonar(String param) {
-        param = param;
-        "test".toUpperCase();
-        if (param == param) {
-            int x = 10 / 0;
-            return x;
-        }
-        return param.length();
-    }
 }
