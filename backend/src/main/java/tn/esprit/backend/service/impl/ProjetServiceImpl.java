@@ -38,4 +38,9 @@ public class ProjetServiceImpl implements IProjetService {
     public List<Projet> getAllProjets() {
         return projetRepository.findAll();
     }
+
+    public int testBugSonar() {
+        String texte = null;
+        return texte.length();
+    }
 }
