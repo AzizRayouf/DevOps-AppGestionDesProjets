@@ -40,8 +40,11 @@ public class ProjetServiceImpl implements IProjetService {
     }
 
     public int testBugSonar(String param) {
-        if (param == null) {
-            return param.length();
+        param = param;
+        "test".toUpperCase();
+        if (param == param) {
+            int x = 10 / 0;
+            return x;
         }
         return param.length();
     }
